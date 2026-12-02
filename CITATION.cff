@@ -3,7 +3,8 @@ message: "If you use this proof and reproduction package, please cite the accomp
 type: software
 license: MIT
 title: "The complete Grundy function of an arithmetic additive vector subtraction game — proof and reproduction package"
-version: "1.0"
+version: "1.0.0"
+doi: "10.5281/zenodo.24741879"
 authors:
   - family-names: "Liang"
     given-names: "Jiacong"

@@ -1,5 +1,7 @@
 # 一个二维加法减法博弈的完整 Grundy 值与染色证明
 
+复现包 v1.0.0 已在 Zenodo 归档，版本 DOI 为 `10.5281/zenodo.24741879`。[Zenodo 归档](https://doi.org/10.5281/zenodo.24741879) · [GitHub Release](https://github.com/111jc/arithmetic-additive/releases/tag/v1.0.0)
+
 [中文阅读稿](paper/zh.pdf) · [英文阅读稿](paper/en.pdf) · [本次运行日志](review/run.log)
 
 对具体二维步集 {(1,2),(3,4),(4,6)} 给出全象限的分区公式，证明前作图 17 的染色刻画，并确定中间区域的周期格。
