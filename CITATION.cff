@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this proof and reproduction package, please cite the accompanying manuscript using the preferred citation below."
+type: software
+license: MIT
+title: "The complete Grundy function of an arithmetic additive vector subtraction game — proof and reproduction package"
+version: "1.0"
+authors:
+  - family-names: "Liang"
+    given-names: "Jiacong"
+preferred-citation:
+  type: unpublished
+  license: CC-BY-4.0
+  title: "The complete Grundy function of an arithmetic additive vector subtraction game"
+  authors:
+    - family-names: "Liang"
+      given-names: "Jiacong"
+  year: 2026
+  version: "1.0"
+  notes: "Author-review manuscript. Chinese author name: 梁家聪. 一个二维加法减法博弈的完整 Grundy 值与染色证明"

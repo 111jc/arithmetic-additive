@@ -1,0 +1,3 @@
+commitment_format=sha256-manifest+32-byte-salt-v1
+manifest_sha256=036729364694d003bcfad2d0c3aea4f8ea7db8ac1fe547a2503290d5d3edc58d
+salt_hex=d3ddd9881b4920a5c5e588622d06ad0482b46a1dcfeba7372357c558287c6245

@@ -1,0 +1,33 @@
+{
+  "original_inclusive_maxima": [
+    768,
+    1024
+  ],
+  "direct_mex_and_forward_coloring_cells": 788225,
+  "nimber_histogram_0_through_3": [
+    209153,
+    208469,
+    207190,
+    163413
+  ],
+  "raw_middle_cells": 22188,
+  "geometric_series_coefficients": 394497,
+  "independent_scales": 35,
+  "raw_cells_across_scale_tests": 393120,
+  "mismatches": 0,
+  "base_rows_in_increasing_t": [
+    "00000000000000000",
+    "01111111111111111",
+    "01022222222222222",
+    "01013333333333333",
+    "01012200000000000",
+    "01012331111111111",
+    "01012320022222222",
+    "01012320113333333",
+    "01012320102200000",
+    "01012320101331111",
+    "01012320101220022",
+    "01012320101233113",
+    "01012320101232002"
+  ]
+}

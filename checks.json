@@ -1,0 +1,7 @@
+[
+  {"args":["lake","build"]},
+  {"args":["lake","env","lean","--trust=0","-DwarningAsError=true","ArithmeticAdditive.lean"]},
+  {"args":["lake","env","lean","--trust=0","-DwarningAsError=true","CheckStatements.lean"]},
+  {"args":["lake","env","lean","--run","Replay.lean"]},
+  {"args":["python","check.py"],"expect_stdout":"numerical.json"}
+]

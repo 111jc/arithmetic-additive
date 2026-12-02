@@ -1,0 +1,92 @@
+Project: arithmetic-additive
+SHA-256: 33 files; 1 original manifests.
+Fresh source copy; no prior build cache.
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+[source] $ lake build
+✔ [2/7] Built ArithmeticAdditive.Formula
+✔ [3/7] Built ArithmeticAdditive.Game
+✔ [4/7] Built ArithmeticAdditive.Coloring
+✔ [5/7] Built ArithmeticAdditive.Geometry
+ℹ [6/7] Built ArithmeticAdditive
+info: .\.\.\.\ArithmeticAdditive.lean:3:0: 'ArithmeticAdditive.mex3_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:4:0: 'ArithmeticAdditive.formula_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:5:0: 'ArithmeticAdditive.scaled_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:6:0: 'ArithmeticAdditive.arithmetic_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:7:0: 'ArithmeticAdditive.zero_iff_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:8:0: 'ArithmeticAdditive.zero_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:9:0: 'ArithmeticAdditive.middle_disjoint' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:10:0: 'ArithmeticAdditive.outer_disjoint' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:11:0: 'ArithmeticAdditive.painted_iff' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:12:0: 'ArithmeticAdditive.figure17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:13:0: 'ArithmeticAdditive.index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:14:0: 'ArithmeticAdditive.zero_iff_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:15:0: 'ArithmeticAdditive.interior_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\ArithmeticAdditive.lean:16:0: 'ArithmeticAdditive.period_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+Exit 0
+
+[source] $ lake env lean --trust=0 -DwarningAsError=true ArithmeticAdditive.lean
+'ArithmeticAdditive.mex3_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.formula_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.scaled_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.arithmetic_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.zero_iff_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.zero_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.middle_disjoint' depends on axioms: [propext, Quot.sound]
+'ArithmeticAdditive.outer_disjoint' depends on axioms: [propext, Quot.sound]
+'ArithmeticAdditive.painted_iff' depends on axioms: [propext, Quot.sound]
+'ArithmeticAdditive.figure17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.zero_iff_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.interior_period_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArithmeticAdditive.period_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0
+
+[source] $ lake env lean --trust=0 -DwarningAsError=true CheckStatements.lean
+'ManuscriptAudit.formula_is_actual_mex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0
+
+[source] $ lake env lean --run Replay.lean
+Kernel replay: 352 safe, total declarations; 43 unsafe/partial declarations skipped.
+Fresh base: Init and Std. Project axioms: 0. All nine designated theorems present.
+Exit 0
+
+[source] $ python check.py
+{
+  "original_inclusive_maxima": [
+    768,
+    1024
+  ],
+  "direct_mex_and_forward_coloring_cells": 788225,
+  "nimber_histogram_0_through_3": [
+    209153,
+    208469,
+    207190,
+    163413
+  ],
+  "raw_middle_cells": 22188,
+  "geometric_series_coefficients": 394497,
+  "independent_scales": 35,
+  "raw_cells_across_scale_tests": 393120,
+  "mismatches": 0,
+  "base_rows_in_increasing_t": [
+    "00000000000000000",
+    "01111111111111111",
+    "01022222222222222",
+    "01013333333333333",
+    "01012200000000000",
+    "01012331111111111",
+    "01012320022222222",
+    "01012320113333333",
+    "01012320102200000",
+    "01012320101331111",
+    "01012320101220022",
+    "01012320101233113",
+    "01012320101232002"
+  ]
+}
+Matched numerical.json.
+Exit 0
+
+PASS

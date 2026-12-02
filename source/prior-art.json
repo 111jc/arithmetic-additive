@@ -1,0 +1,147 @@
+{
+  "checked_local_date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scope": "Bibliographic and citation records observed during this review; absence is not proof of priority.",
+  "sources": {
+    "openalex_citing": {
+      "query_url": "https://api.openalex.org/works?filter=cites%3AW4401487678&per_page=100&select=id%2Cdisplay_name%2Cdoi%2Cpublication_year",
+      "count": 5,
+      "records": [
+        {
+          "id": "https://openalex.org/W7129350668",
+          "display_name": "Two Dimensional Subtraction -- Transfer Games",
+          "doi": "https://doi.org/10.48550/arxiv.2602.14325",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4411039599",
+          "display_name": "A brief conversation about subtraction games",
+          "doi": "https://doi.org/10.1017/9781009565486.003",
+          "publication_year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7162311448",
+          "display_name": "Generalizing OOOOOOB",
+          "doi": "https://doi.org/10.47443/dml.2026.142",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7163166411",
+          "display_name": "On the Complexity of Recurrence Evaluation",
+          "doi": "https://doi.org/10.48550/arxiv.2606.01175",
+          "publication_year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7238859126",
+          "display_name": "A general reduction and explicit remoteness formulas for exact slow 2-Nim",
+          "doi": "https://doi.org/10.48550/arxiv.2611.27343",
+          "publication_year": 2026
+        }
+      ]
+    },
+    "semantic_scholar_citing": {
+      "query_url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2307.12458/citations?fields=title,url,year&limit=100",
+      "returned": 4,
+      "records": [
+        {
+          "paperId": "50eca391aafb529421aab8fdd49e4769f54dd028",
+          "url": "http://www.semanticscholar.org/paper/50eca391aafb529421aab8fdd49e4769f54dd028",
+          "title": "Quadratic periods after adjoining one move to a fixed subtraction game",
+          "year": 2026
+        },
+        {
+          "paperId": "17f487d0c2f0406dc907e44587d6dd7c6690d850",
+          "url": "http://www.semanticscholar.org/paper/17f487d0c2f0406dc907e44587d6dd7c6690d850",
+          "title": "A general reduction and explicit remoteness formulas for exact slow 2-Nim",
+          "year": 2026
+        },
+        {
+          "paperId": "af0d549770b722bf68ad5efe71c52e71bf677aab",
+          "url": "http://www.semanticscholar.org/paper/af0d549770b722bf68ad5efe71c52e71bf677aab",
+          "title": "On the Complexity of Recurrence Evaluation",
+          "year": 2026
+        },
+        {
+          "paperId": "46ce634c9c0ff90e1c90e78f9c830b9892ec126c",
+          "url": "http://www.semanticscholar.org/paper/46ce634c9c0ff90e1c90e78f9c830b9892ec126c",
+          "title": "Generalizing OOOOOOB",
+          "year": 2026
+        }
+      ]
+    },
+    "crossref_metadata": [
+      {
+        "DOI": "10.1016/j.tcs.2024.114775",
+        "title": [
+          "Subtraction games in more than one dimension"
+        ],
+        "volume": "1016",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              11
+            ]
+          ]
+        },
+        "page": "114775",
+        "article-number": "114775"
+      },
+      {
+        "DOI": "10.1016/j.aam.2010.10.004",
+        "title": [
+          "Lattice point methods for combinatorial games"
+        ],
+        "volume": "46",
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              1
+            ]
+          ]
+        },
+        "page": "363-378",
+        "article-number": null
+      },
+      {
+        "DOI": "10.1017/9781009565486.003",
+        "title": [
+          "A brief conversation about subtraction games"
+        ],
+        "volume": null,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              31
+            ]
+          ]
+        },
+        "page": "25-42",
+        "article-number": null
+      }
+    ],
+    "hexagon_title_results": [
+      {
+        "query_url": "https://hexagonmath.org/search?q=arithmetic%20additive",
+        "works_on_returned_page": []
+      },
+      {
+        "query_url": "https://hexagonmath.org/search?q=middle%20segment",
+        "works_on_returned_page": []
+      },
+      {
+        "query_url": "https://hexagonmath.org/search?q=outcome%20segmentation",
+        "works_on_returned_page": []
+      },
+      {
+        "query_url": "https://hexagonmath.org/search?q=vector%20subtraction",
+        "works_on_returned_page": [
+          "Nim-values of two-move and symmetric three-move vector subtraction games, with machine-checked proofs"
+        ]
+      }
+    ]
+  }
+}
